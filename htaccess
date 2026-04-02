@@ -1,0 +1,8 @@
+# ===== রক্তবিন্দু - পুরাতন ডোমেইন থেকে নতুন ডোমেইনে 301 Redirect =====
+
+Options -Indexes
+RewriteEngine On
+
+# HTTP ও HTTPS উভয় থেকে নতুন ডোমেইনে redirect
+RewriteCond %{HTTP_HOST} ^(www\.)?roktobindursb\.com$ [NC]
+RewriteRule ^(.*)$ https://www.roktobindu.com.bd/$1 [R=301,L]
